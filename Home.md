@@ -1,0 +1,1 @@
+This contains information for using the segmentation evaluation application.  For more details on the types of metrics and stats used in this app, please consult [DVIDSparkServices](https://github.com/janelia-flyem/DVIDSparkServices).
